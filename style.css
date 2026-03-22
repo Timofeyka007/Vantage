@@ -1,0 +1,120 @@
+/* Main styles */
+:root {
+  --white: #ffffff;
+  --white-75: rgba(255, 255, 255, 0.75);
+  --white-40: rgba(255, 255, 255, 0.4);
+
+  --black: #000000;
+  --dark: #141414;
+  --dark-2: #222222;
+  --dark-3: #3d3d3d;
+
+  --gray-light: #ebebeb;
+
+  --gold: #99823d;
+  --gold-light: #a68f4b;
+
+  --red-accent: #e63946;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul{
+    padding: 0;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.container{
+    max-width: 1334px;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+/* Header */
+
+header{
+    min-height: 68px;
+    background-color: var(--dark);
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.logo{
+    display: flex;
+    width: 326px;
+    height: 136px;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--gold);
+    position: absolute;
+}
+
+.architecture{
+    display: flex;
+    width: 174px;
+    height: 17px;
+    outline: 1px dotted green;
+    z-index: 10;
+    margin-left: 326px;
+    justify-content: right;
+}
+
+.menu ul{
+    display: flex;
+}
+
+/* Main */
+
+.hero{
+    background-color: var(--dark);
+}
+
+.hero .container{
+    position: relative;
+}
+
+.hero-image{
+    display: block;
+    width: 978px;
+    height: 590px;
+}
+
+.hero-list{
+    display: block;
+    width: 815px;
+    height: 68px;
+    background-color: var(--gray-light);
+}
+
+.decoration-box{
+    width: 489px;
+    height: 329px;
+    background-color: var(--gold);
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.hero-card{
+    width: 584px;
+    height: 455px;
+    background-color: var(--white);
+    position: absolute;
+    right: 68px;
+    top: 68px;
+    z-index: 10; 
+}
